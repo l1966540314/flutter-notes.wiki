@@ -12,8 +12,8 @@
 
 列出项目使用模拟器：
 
-flutter emulator
+`flutter emulator`
 
 Code:
 
-打开帮助创建flutter项目：shift+command+H搜索flutter创建
+打开帮助创建flutter项目：`shift+command+H`搜索flutter创建
